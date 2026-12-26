@@ -3,17 +3,17 @@ Neko
 
 Neko é um RPG de fantasia sandbox em desenvolvimento para Android.
 
-Downloads
+📦 Downloads
 
-Os APKs públicos de teste ficam disponíveis na seção "Releases" (https://github.com/R336-i/Neko-Releases/releases).
+Os APKs públicos estão disponíveis na página de "Releases" (https://github.com/R336-i/Neko-Releases/releases).
 
-Versão atual
+🎮 Versão atual
 
 - Versão: 0.5.0
 - Plataforma: Android
 - Canal: Beta
 
-Aviso
+⚠️ Aviso
 
 Neko está em desenvolvimento. As versões beta podem apresentar bugs, falhas e mudanças.
 
@@ -25,4 +25,6 @@ Encontrou algum problema durante o jogo?
 
 Ajude a melhorar o Neko enviando seus relatos!
 
-Projeto Neko.
+❤️ Projeto Neko
+
+Obrigado por testar e apoiar o desenvolvimento!
