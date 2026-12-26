@@ -17,15 +17,12 @@ Aviso
 
 Neko está em desenvolvimento. As versões beta podem apresentar bugs, falhas e mudanças.
 
-Faça backup dos seus dados antes de atualizar.
+🐛 Suporte e Relatórios de Bugs
 
-Feedback
+Encontrou algum problema durante o jogo?
 
-Ao encontrar um problema, informe:
+"Clique aqui para relatar um bug ou enviar uma sugestão." (https://github.com/R336-i/Neko-Releases/issues/new)
 
-- Modelo do aparelho.
-- Versão do Android.
-- Descrição do problema.
-- Como reproduzir o erro.
+Ajude a melhorar o Neko enviando seus relatos!
 
 Projeto Neko.
