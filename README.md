@@ -1,7 +1,7 @@
-# Neko-Releases
+# Drakonia-Releases
 Neko
 
-Neko é um RPG de fantasia sandbox em desenvolvimento para Android.
+Drakonia é um RPG de fantasia sandbox em desenvolvimento para Android.
 
 📦 Downloads
 
@@ -15,7 +15,7 @@ Os APKs públicos estão disponíveis na página de "Releases" (https://github.c
 
 ⚠️ Aviso
 
-Neko está em desenvolvimento. As versões beta podem apresentar bugs, falhas e mudanças.
+Drakonia está em desenvolvimento. As versões beta podem apresentar bugs, falhas e mudanças.
 
 🐛 Suporte e Relatórios de Bugs
 
@@ -23,8 +23,8 @@ Encontrou algum problema durante o jogo?
 
 "Clique aqui para relatar um bug ou enviar uma sugestão." (https://github.com/R336-i/Neko-Releases/issues/new)
 
-Ajude a melhorar o Neko enviando seus relatos!
+Ajude a melhorar o Drakonia enviando seus relatos!
 
-❤️ Projeto Neko
+❤️ Projeto Drakonia
 
 Obrigado por testar e apoiar o desenvolvimento!
