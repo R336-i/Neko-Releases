@@ -1,5 +1,5 @@
 # Drakonia-Releases
-Neko
+Decidimos mudar o nome do nosso game de Neko para Drakonia.
 
 Drakonia é um RPG de fantasia sandbox em desenvolvimento para Android.
 
