@@ -9,7 +9,7 @@ Os APKs públicos estão disponíveis na página de "Releases" (https://github.c
 
 🎮 Versão atual
 
-- Versão: 0.7.4
+- Versão: 0.16.0
 - Plataforma: Android
 - Canal: Beta
 
